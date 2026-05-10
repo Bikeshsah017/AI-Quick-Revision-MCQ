@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ANTIGRAVITY Study Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <span class="hero-badge">ANTIGRAVITY · Learning Workspace</span>
+        <h1>ANTIGRAVITY Study Assistant</h1>
+        <p>Defy confusion. Accelerate mastery with smart search, adaptive quizzes, and progress tracking.</p>
+      </div>
+      <div class="hero-actions">
+        <button id="refreshStatsBtn" class="ghost-btn">Refresh Analytics</button>
+      </div>
+    </header>
+
+    <section class="stats-grid">
+      <article class="stat-card">
+        <h3>Questions Asked</h3>
+        <p id="questionsAsked">0</p>
+      </article>
+      <article class="stat-card">
+        <h3>Quizzes Attempted</h3>
+        <p id="quizzesAttempted">0</p>
+      </article>
+      <article class="stat-card">
+        <h3>Average Score</h3>
+        <p id="avgScore">0%</p>
+      </article>
+      <article class="stat-card">
+        <h3>Dataset Coverage</h3>
+        <p id="datasetCoverage">0 topics</p>
+      </article>
+    </section>
+
+    <main class="main-grid">
+      <section class="card quiz-card large-panel">
+        <h2>Adaptive Quiz Lab</h2>
+        <div class="quiz-controls">
+          <div>
+            <label for="difficulty">Difficulty</label>
+            <select id="difficulty">
+              <option value="easy">Easy</option>
+              <option value="medium">Medium</option>
+              <option value="hard">Hard</option>
+            </select>
+          </div>
+          <div>
+            <label for="topic">Topic (optional)</label>
+            <select id="topic">
+              <option value="">All Topics</option>
+            </select>
+          </div>
+          <div>
+            <label for="numQuestions">Questions</label>
+            <select id="numQuestions">
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5" selected>5</option>
+            </select>
+          </div>
+        </div>
+        <button id="generateQuizBtn" class="full-btn">Generate Quiz</button>
+        <div id="quizArea" class="quiz-area"></div>
+        <div id="scoreBoard" class="score-board"></div>
+      </section>
+
+      <section class="card search-card compact-panel">
+        <h2>Top Similar Matches</h2>
+        <input id="searchQueryInput" type="text" placeholder="Type a query to find similar topics..." />
+        <button id="runSearchBtn" class="ghost-btn full-btn">Analyze Query</button>
+        <div id="searchResults" class="search-results"></div>
+      </section>
+
+      <section class="card history-card compact-panel">
+        <h2>Recent Quiz History</h2>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
